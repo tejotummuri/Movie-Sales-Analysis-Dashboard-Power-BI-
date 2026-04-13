@@ -5,32 +5,44 @@
 This project presents an interactive Movie Sales Analysis Dashboard built using Power BI, designed to uncover insights from a movie dataset. The dashboard helps analyze trends in movie performance, revenue, genres, and audience preferences through effective data visualization and storytelling.
 
 📊 Key Features
+
 📈 Revenue Analysis – Identify top-performing movies based on sales
+
 🎭 Genre Insights – Understand which genres dominate the market
+
 ⭐ Rating vs Revenue – Analyze how ratings impact sales
+
 🗓️ Year-wise Trends – Track movie performance over time
+
 🏆 Top Movies Ranking – Highlight highest-grossing films
+
 🧹 Data Preparation
 Cleaned and transformed raw data using Power Query Editor
 Handled missing values and standardized formats
 Created separate tables for better data modeling (Normalization)
 Established relationships between tables
+
 🧮 DAX Measures Used
+
 Total Revenue
 Average Rating
 Movie Count
 Year-wise Growth Analysis
 Custom KPIs for performance tracking
+
 📌 Tools & Technologies
+
 Power BI Desktop
 DAX (Data Analysis Expressions)
 Power Query
 Data Modeling Techniques
+
 📷 Dashboard Preview
 
 (Add your dashboard screenshots here)
 
 💡 Key Insights
+
 Certain genres consistently generate higher revenue
 High-rated movies tend to perform better commercially
 Movie production and revenue trends show growth over the years
